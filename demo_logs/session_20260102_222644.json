@@ -1,0 +1,15 @@
+{
+  "session_id": "20260102_222644",
+  "start_time": "2026-01-02T22:26:44.065035",
+  "operator_id": "DEMO_OPERATOR",
+  "device_id": "SIMULATOR_001",
+  "config": {
+    "consecutive_threshold": 5,
+    "confidence_threshold": 0.5,
+    "log_directory": "./demo_logs",
+    "enable_audio_alert": true,
+    "enable_lockdown": true,
+    "operator_id": "DEMO_OPERATOR",
+    "device_id": "SIMULATOR_001"
+  }
+}

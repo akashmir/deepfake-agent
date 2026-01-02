@@ -1,0 +1,52 @@
+# Configuration for Agentic Deepfake Detection System
+
+# Agent Behavior Settings
+consecutive_threshold: 5          # Number of consecutive fake frames before triggering alert
+confidence_threshold: 0.5          # Minimum confidence score for classification (0.0-1.0)
+
+# Operational Mode
+enable_lockdown: false            # Auto-lockdown on threat detection (set true for tactical ops)
+enable_audio_alert: true          # Enable audio alerts
+enable_auto_recovery: true        # Auto-recover from lockdown after genuine content verified
+
+# Logging Configuration
+log_directory: "./evidence_logs"  # Directory for evidence logs
+enable_cryptographic_signing: true # Create SHA-256 hashes for evidence
+log_retention_days: 30            # Days to retain logs (for cleanup scripts)
+
+# Device Identification
+operator_id: "OPERATOR_001"       # Unique operator identifier
+device_id: "DEVICE_001"           # Unique device identifier
+deployment_type: "PROTOTYPE"      # PROTOTYPE, FIELD, TACTICAL, CLOUD
+
+# Detection Model Settings
+model_path: "weights/resnetinceptionv1_epoch_32.pth"
+use_gpu: true                     # Use CUDA if available
+batch_processing: false           # Process multiple frames in batch (future)
+
+# Display Settings
+show_threat_overlay: true         # Display threat level on video
+show_gradcam: false              # Show GradCAM heatmap (performance intensive)
+display_fps: true                # Show frames per second
+
+# RBAC Settings (Future Implementation)
+require_authentication: false     # Require operator login
+session_timeout_minutes: 30      # Auto-logout timeout
+allowed_roles:
+  - OPERATOR
+  - SUPERVISOR
+  - ADMIN
+
+# Performance Settings
+max_detection_history: 100       # Maximum detections to keep in memory
+enable_statistics: true          # Track and display session statistics
+
+# Alert Thresholds
+warn_threshold_percentage: 60    # Threat % for warning state
+alert_threshold_percentage: 80   # Threat % for alert state
+recovery_frames: 10              # Consecutive genuine frames for recovery
+
+# Advanced Features (Future)
+enable_audio_detection: false    # Integrate audio deepfake detection
+multi_model_ensemble: false      # Use multiple models for voting
+compression_aware_mode: false    # Special handling for compressed video

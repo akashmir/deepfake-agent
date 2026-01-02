@@ -1,0 +1,18 @@
+{
+  "session_id": "20260102_225932",
+  "timestamp": "2026-01-02T22:59:32.948785",
+  "operator_id": "DEMO_TESTER",
+  "device_id": "SIMULATOR",
+  "detection": {
+    "timestamp": "2026-01-02T22:59:32.948785",
+    "prediction": "FAKE",
+    "confidence": 0.7767952703893508,
+    "consecutive_count": 5,
+    "threat_level": 100,
+    "frame_data": {}
+  },
+  "threat_level": 100,
+  "consecutive_count": 5,
+  "total_frames_analyzed": 379,
+  "evidence_hash": "2eabac5cc40a26291ed50fe31fb3c8d59339ba11e818cfd4de3b1c2cb2947a6d"
+}
